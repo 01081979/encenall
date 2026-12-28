@@ -122,3 +122,55 @@ footer p{margin:0}.footer-brand{color:var(--ink);font:500 22px/1 var(--serif);le
  .award-list p{font-size:12px}
  .contact-page>.contact-email{font-size:19px;padding:12px 15px}
 }
+
+
+/* Revisió de contrast i densitat: menys mida i menys espai vertical a les planes. */
+.page{padding-top:56px;padding-bottom:58px}
+.page>h1{font-size:clamp(39px,4.6vw,56px);margin:10px auto 18px}
+.page>h2{font-size:clamp(23px,2.4vw,29px);margin-bottom:18px}
+.page>.page-intro{font-size:14px!important;line-height:1.65!important;margin-bottom:26px!important}
+.page>p:not(.eyebrow):not(.page-note){font-size:13px;line-height:1.7}
+.content-grid{gap:16px}
+.content-grid article{min-height:0;padding:19px 22px 21px}
+.content-grid h2{font-size:21px;margin:6px 0 9px}
+.content-grid p,.news-card p{font-size:12px;line-height:1.7}
+.news-card{padding:19px 23px 21px;margin-top:14px!important}
+.news-card h2{font-size:23px}
+.page>.page-note{margin-top:30px}
+
+/* Premis: eliminem qualsevol efecte de capa translúcida. Text fosc sobre targetes clares. */
+.page:has(.award-list){background:linear-gradient(to bottom,var(--sage-dark) 0 285px,var(--paper) 285px);padding-bottom:48px}
+.page:has(.award-list)>.page-intro{color:#f5f1e9!important}
+.page:has(.award-list)>.page-note{color:#62645b;border-color:#d8d2c7}
+.award-list{max-width:860px!important;margin-top:12px!important;border:0!important;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.award-list article,.award-list article:nth-child(even){
+ display:block;min-height:122px;padding:17px 19px;background:#fbfaf6!important;
+ border:1px solid #ded8cd!important;border-top:3px solid var(--rust)!important;
+ box-shadow:none!important;border-radius:2px
+}
+.award-list article>span{display:block;padding:0 0 5px;color:#a34f3e;font-size:11px}
+.award-list h3{margin:0 0 6px;color:#292d27!important;font-size:19px;line-height:1.25}
+.award-list p{max-width:none;color:#55584f!important;font-size:12px;line-height:1.65}
+@media(max-width:620px){
+ .page{padding-top:43px;padding-bottom:48px}
+ .page>h1{font-size:39px}
+ .page>.page-intro{font-size:13px!important}
+ .award-list{grid-template-columns:1fr;gap:9px}
+ .award-list article,.award-list article:nth-child(even){min-height:0;padding:14px 16px}
+ .award-list h3{font-size:18px}
+ .award-list p{font-size:12px}
+}
+
+/* Contacte: correu molt visible i sense text blanc sobre fons clar. */
+.contact-page{background:linear-gradient(to bottom,var(--sage-dark) 0 285px,var(--paper) 285px)!important}
+.contact-page>.page-intro{color:#f7f4ed!important}
+.contact-page>.contact-email{
+ display:inline-block!important;width:auto!important;max-width:100%;
+ margin:16px auto 0!important;padding:12px 20px!important;
+ background:#fff!important;color:#252a24!important;
+ border:1px solid #d5cdbf!important;border-bottom:3px solid var(--rust)!important;
+ border-radius:2px;font:600 clamp(19px,2.2vw,24px)/1.35 var(--serif)!important;
+ letter-spacing:0!important;text-decoration:none!important;
+}
+.contact-page>.contact-email span{color:#9e4938!important;font-weight:700}
+.contact-page>.page-note{color:#66685f!important}
