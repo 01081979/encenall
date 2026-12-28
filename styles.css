@@ -88,3 +88,37 @@ footer p{margin:0}.footer-brand{color:var(--ink);font:500 22px/1 var(--serif);le
 }
 
 .contact-page > p:not(.eyebrow):not(.page-note){background:transparent;border:0;padding:0;box-shadow:none}
+
+
+/* Ajustos de lectura: premis, contacte i escala tipogràfica interior. */
+.page>h1{font-size:clamp(43px,5.2vw,64px);line-height:1.08;margin-bottom:23px}
+.page>h2{font-size:clamp(25px,2.7vw,33px)}
+.page>.page-intro{font-size:15px!important;line-height:1.75!important}
+.page>p:not(.eyebrow):not(.page-note){font-size:14px;line-height:1.8}
+.content-grid h2{font-size:23px}
+.news-card h2{font-size:25px}
+
+/* Els premis queden sobre un fons continu: cap fila no cau sobre el paper clar. */
+.page:has(.award-list){background:var(--sage-dark);padding-bottom:48px}
+.award-list{max-width:900px!important;margin-top:8px!important;border-top:1px solid rgba(255,255,255,.28)}
+.award-list article{grid-template-columns:78px 1fr;gap:22px;padding:20px 23px;background:rgba(255,255,255,.075);border-bottom:1px solid rgba(255,255,255,.24)}
+.award-list article:nth-child(even){background:rgba(255,255,255,.12)}
+.award-list article>span{color:#efb49f;font-size:12px;font-weight:700}
+.award-list h3{color:#fff;font-size:22px;line-height:1.3}
+.award-list p{color:#f0eee7;font-size:13px;line-height:1.75}
+.page:has(.award-list)>.page-note{max-width:900px;color:#e5e2d9;border-color:rgba(255,255,255,.28);font-size:10px}
+
+/* Contacte: text fosc sobre una superfície clara, amb contrast suficient. */
+.contact-page{background:linear-gradient(to bottom,var(--sage-dark) 0 355px,var(--paper) 355px)}
+.contact-page>.page-intro{color:#f4f1e9!important}
+.contact-page>.contact-title{color:#efb49f}
+.contact-page>.contact-email{width:fit-content;margin:18px auto 0;padding:13px 22px 14px;background:#f4f1e9;border:1px solid #e0d8ca;border-radius:2px;color:#30382f;font:600 clamp(20px,2.5vw,27px)/1.4 var(--serif);letter-spacing:.01em}
+.contact-page>.contact-email span{color:#ad5d49}
+@media(max-width:620px){
+ .page>h1{font-size:42px}
+ .page>h2{font-size:27px}
+ .award-list article{grid-template-columns:54px 1fr;gap:12px;padding:17px 13px}
+ .award-list h3{font-size:20px}
+ .award-list p{font-size:12px}
+ .contact-page>.contact-email{font-size:19px;padding:12px 15px}
+}
