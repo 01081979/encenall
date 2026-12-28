@@ -222,3 +222,60 @@ footer p{margin:0}.footer-brand{color:var(--ink);font:500 22px/1 var(--serif);le
 }
 .contact-page>.contact-email span{color:#efb49f!important}
 .contact-page>.page-note{color:#e2e0d7!important;border-color:rgba(255,255,255,.25)!important}
+
+
+/* Correccions verificables: portada una mica més amunt, premis en una sola columna i agermanaments centrat. */
+@media(min-width:621px){
+  .cover-copy{transform:translateY(-28px)}
+}
+@media(max-width:620px){
+  .cover-copy{transform:translateY(-18px)}
+}
+
+/* Forcem una única columna real per als cinc premis, també en pantalles grans. */
+main.page .award-list,
+main.page .award-list.light{
+  display:flex!important;
+  flex-direction:column!important;
+  flex-wrap:nowrap!important;
+  align-items:stretch!important;
+  width:100%!important;
+  max-width:780px!important;
+  margin:12px auto 0!important;
+  gap:10px!important;
+}
+main.page .award-list > article,
+main.page .award-list.light > article,
+main.page .award-list > article:nth-child(even){
+  display:grid!important;
+  grid-template-columns:58px minmax(0,1fr)!important;
+  width:100%!important;
+  min-height:0!important;
+  margin:0!important;
+  padding:14px 18px!important;
+  background:#e3e7df!important;
+  border:0!important;
+  border-left:3px solid #879482!important;
+  border-radius:2px!important;
+  box-shadow:none!important;
+  gap:16px!important;
+}
+main.page .award-list > article > span{color:#566653!important;padding-top:2px!important}
+main.page .award-list > article h3{color:#292d27!important;margin:0 0 3px!important;font-size:18px!important}
+main.page .award-list > article p{color:#4d534b!important;font-size:12px!important;line-height:1.55!important}
+
+/* La tercera targeta ocupa la fila i queda centrada respecte de les dues primeres. */
+main.page .content-grid{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+}
+main.page .content-grid > article:nth-child(3){
+  grid-column:1 / -1!important;
+  width:calc(50% - 8px)!important;
+  justify-self:center!important;
+}
+@media(max-width:620px){
+  main.page .content-grid{grid-template-columns:1fr!important}
+  main.page .content-grid > article:nth-child(3){grid-column:1!important;width:100%!important}
+  main.page .award-list > article{grid-template-columns:48px minmax(0,1fr)!important;padding:13px 14px!important}
+}
