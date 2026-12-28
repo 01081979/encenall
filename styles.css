@@ -334,3 +334,24 @@ main.page.contact-page > p.page-intro{
   border-radius:0!important;
   box-shadow:none!important;
 }
+
+
+/* L'associació: text narratiu integrat, amb una sola mida i una sola família tipogràfica. */
+main.page.association-page > p:not(.eyebrow):not(.page-note){
+  max-width:780px!important;
+  margin:0 auto 18px!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  color:#55584f!important;
+  font:400 15px/1.85 var(--sans)!important;
+}
+@media(max-width:620px){
+  main.page.association-page > p:not(.eyebrow):not(.page-note){
+    font-size:14px!important;
+    line-height:1.8!important;
+    margin-bottom:16px!important;
+  }
+}
