@@ -419,3 +419,9 @@ main.page.association-page > p:not(.eyebrow):not(.page-note){
 .archive-image:hover img{transform:scale(1.035)}
 @media(max-width:700px){.archive-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.images-page .image-collection h2{font-size:22px}}
 @media(max-width:420px){.archive-gallery{grid-template-columns:1fr}}
+
+
+/* Cronologia de la portada */
+.cover-timeline{list-style:none;margin:30px 0 0;padding:0 0 0 17px;border-left:2px solid var(--rust-light);color:rgba(255,255,255,.78);font:500 11px/1.9 var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.cover-timeline li{margin:0 0 5px}
+.cover-timeline li:last-child{margin-bottom:0}
