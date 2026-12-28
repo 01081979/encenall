@@ -312,3 +312,9 @@ main.page.contact-page > p.page-intro{
 /* Cultura: els quatre apartats formen una graella regular de dues files. */
 main.page .culture-grid > article:nth-child(3){grid-column:auto!important;width:auto!important;justify-self:stretch!important}
 @media(min-width:621px){main.page .culture-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+
+
+/* Navegació principal una mica més gran i fàcil de llegir. */
+.site-header nav a{font-size:12px!important;letter-spacing:.10em!important;padding:9px 0!important}
+@media(max-width:900px){.site-header nav a{font-size:12px!important}}
+@media(max-width:620px){.site-header nav a{font-size:11px!important}}
