@@ -506,3 +506,12 @@ main.page .award-list > article p{
     max-height:120px!important;
   }
 }
+
+
+/* Crèdits fotogràfics: discrets i llegibles sota la galeria. */
+.photo-credits{margin-top:22px}
+.photo-credits .page-note{margin-bottom:12px}
+.photo-credits-title{font:600 11px/1.5 "DM Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#777;margin:0 0 6px}
+.photo-credits ul{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px 16px}
+.photo-credits li{font:400 11px/1.65 "DM Sans",sans-serif;color:#777}
+.photo-credits a{color:inherit;text-decoration:underline;text-decoration-color:#c9c2b5;text-underline-offset:2px}
