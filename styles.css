@@ -86,3 +86,5 @@ footer p{margin:0}.footer-brand{color:var(--ink);font:500 22px/1 var(--serif);le
  background:var(--white);border-left:2px solid var(--rust);padding:17px 22px;
  box-shadow:0 8px 24px rgba(37,39,34,.045);margin-bottom:13px;
 }
+
+.contact-page > p:not(.eyebrow):not(.page-note){background:transparent;border:0;padding:0;box-shadow:none}
