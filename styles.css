@@ -174,3 +174,51 @@ footer p{margin:0}.footer-brand{color:var(--ink);font:500 22px/1 var(--serif);le
 }
 .contact-page>.contact-email span{color:#9e4938!important;font-weight:700}
 .contact-page>.page-note{color:#66685f!important}
+
+
+/* Darrera afinació de portada i pàgines interiors. */
+.cover h1{font-size:clamp(46px,5.6vw,72px);line-height:1.08}
+.cover-lead{font-size:clamp(15px,1.6vw,18px);line-height:1.5}
+.cover-date{margin-top:30px}
+
+/* Premis en columna única, de dalt a baix, amb verd suau i text fosc. */
+.page:has(.award-list){background:linear-gradient(to bottom,var(--sage-dark) 0 260px,var(--paper) 260px)!important}
+.award-list{display:flex!important;flex-direction:column!important;gap:9px!important;max-width:780px!important;margin:10px auto 0!important}
+.award-list article,.award-list article:nth-child(even){
+ display:grid!important;grid-template-columns:58px 1fr!important;gap:17px!important;
+ align-items:start;background:#e3e7df!important;border:0!important;
+ border-left:3px solid #879482!important;border-radius:2px!important;
+ min-height:0!important;padding:13px 17px!important;box-shadow:none!important
+}
+.award-list article>span{padding-top:2px!important;color:#566653!important;font-size:11px!important}
+.award-list h3{color:#292d27!important;font-size:18px!important;margin:0 0 3px!important}
+.award-list p{color:#4d534b!important;font-size:12px!important;line-height:1.55!important}
+.page:has(.award-list)>.page-note{margin-top:22px!important}
+
+/* La portada queda més equilibrada i menys dominant. */
+@media(min-width:621px){
+ .cover{min-height:510px}
+}
+
+/* Activitats: la tercera targeta queda centrada, sense deixar un buit lateral. */
+.content-grid article:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 8px);justify-self:center}
+@media(max-width:620px){
+ .content-grid article:last-child:nth-child(odd){grid-column:auto;width:100%}
+}
+
+/* Contacte: fons uniforme, missatge i adreça llegibles. Sense barra ni subratllat blanc. */
+.contact-page{background:var(--sage-dark)!important}
+.contact-page>.eyebrow{color:#efb49f!important}
+.contact-page>h1{color:#fff!important}
+.contact-page>h2{color:#efb49f!important}
+.contact-page>.page-intro{color:#f5f2eb!important;opacity:1!important}
+.contact-page>.contact-email{
+ display:inline-block!important;width:auto!important;max-width:100%;
+ margin:17px auto 0!important;padding:8px 0!important;
+ background:transparent!important;color:#fff!important;
+ border:0!important;border-radius:0!important;box-shadow:none!important;
+ font:600 clamp(21px,2.4vw,27px)/1.4 var(--serif)!important;
+ text-decoration:none!important
+}
+.contact-page>.contact-email span{color:#efb49f!important}
+.contact-page>.page-note{color:#e2e0d7!important;border-color:rgba(255,255,255,.25)!important}
