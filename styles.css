@@ -318,3 +318,19 @@ main.page .culture-grid > article:nth-child(3){grid-column:auto!important;width:
 .site-header nav a{font-size:12px!important;letter-spacing:.10em!important;padding:9px 0!important}
 @media(max-width:900px){.site-header nav a{font-size:12px!important}}
 @media(max-width:620px){.site-header nav a{font-size:11px!important}}
+
+
+/* Contacte: eliminem la capsa clara del text central; queda integrat al fons verd. */
+main.page.contact-page > p.page-intro{
+  display:block!important;
+  width:auto!important;
+  max-width:780px!important;
+  margin:20px auto 22px!important;
+  padding:0!important;
+  background:transparent!important;
+  color:#f5f2eb!important;
+  opacity:1!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+}
