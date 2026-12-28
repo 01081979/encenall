@@ -290,3 +290,20 @@ main.page .content-grid > article:nth-child(3){
 .page .culture-grid h2{margin:5px 0 11px!important;font:500 23px/1.25 var(--serif)!important;color:var(--ink)!important}
 .page .culture-grid p{margin:0!important;color:#55584f!important;font:400 13px/1.8 var(--sans)!important}
 @media(max-width:620px){.page .culture-grid{grid-template-columns:1fr!important;gap:14px!important}.page .culture-grid article{min-height:0!important;padding:21px 22px!important}}
+
+
+/* Contacte: el text introductori va dins d'una superfície clara amb tinta fosca. */
+main.page.contact-page > p.page-intro{
+  display:block!important;
+  width:fit-content!important;
+  max-width:min(780px,100%)!important;
+  margin:20px auto 22px!important;
+  padding:15px 20px!important;
+  background:#e3e7df!important;
+  color:#30382f!important;
+  opacity:1!important;
+  border-left:3px solid #879482!important;
+  border-radius:2px!important;
+  font-size:15px!important;
+  line-height:1.75!important;
+}
