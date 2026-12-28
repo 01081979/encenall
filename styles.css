@@ -307,3 +307,8 @@ main.page.contact-page > p.page-intro{
   font-size:15px!important;
   line-height:1.75!important;
 }
+
+
+/* Cultura: els quatre apartats formen una graella regular de dues files. */
+main.page .culture-grid > article:nth-child(3){grid-column:auto!important;width:auto!important;justify-self:stretch!important}
+@media(min-width:621px){main.page .culture-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
