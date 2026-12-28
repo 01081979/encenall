@@ -460,3 +460,16 @@ main.page .award-list p{font-size:15px!important;line-height:1.75!important}
  .archive-gallery{grid-template-columns:repeat(2,minmax(0,1fr))!important}
  .archive-image{max-height:120px!important}
 }
+
+
+/* Premis: mateixa mida de lectura que els textos de la pàgina Activitats. */
+main.page .award-list > article p{
+  font-size:15px!important;
+  line-height:1.8!important;
+}
+@media(max-width:620px){
+  main.page .award-list > article p{
+    font-size:15px!important;
+    line-height:1.75!important;
+  }
+}
