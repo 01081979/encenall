@@ -355,3 +355,28 @@ main.page.association-page > p:not(.eyebrow):not(.page-note){
     margin-bottom:16px!important;
   }
 }
+
+/* Contacte: missatge i adreça de correu amb la mateixa mida i família tipogràfica. */
+main.page.contact-page > p.page-intro{
+  margin:20px auto 8px!important;
+  font:400 15px/1.75 var(--sans)!important;
+  text-align:center!important;
+}
+main.page.contact-page > a.contact-email{
+  display:block!important;
+  width:fit-content!important;
+  max-width:100%!important;
+  margin:0 auto!important;
+  padding:0!important;
+  background:transparent!important;
+  border:0!important;
+  box-shadow:none!important;
+  color:#f5f2eb!important;
+  font:600 15px/1.75 var(--sans)!important;
+  text-align:center!important;
+}
+main.page.contact-page > a.contact-email span{
+  margin-left:4px!important;
+  color:#efb49f!important;
+  font:inherit!important;
+}
