@@ -279,3 +279,14 @@ main.page .content-grid > article:nth-child(3){
   main.page .content-grid > article:nth-child(3){grid-column:1!important;width:100%!important}
   main.page .award-list > article{grid-template-columns:48px minmax(0,1fr)!important;padding:13px 14px!important}
 }
+
+
+/* Cultura: quatre blocs diferenciats en una graella de dues columnes. */
+.page .culture-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:18px!important;max-width:1080px!important;margin:0 auto!important}
+.page .culture-grid article{display:block!important;width:auto!important;grid-column:auto!important;justify-self:stretch!important;min-height:190px!important;padding:24px 26px!important;background:#ebe7dd!important;border:0!important;border-top:3px solid var(--rust)!important;border-radius:2px!important;box-shadow:0 7px 22px rgba(37,39,34,.045)!important}
+.page .culture-grid article:nth-child(2){background:#e5e7df!important;border-top-color:var(--sage)!important}
+.page .culture-grid article:nth-child(3){background:#eee3dc!important;border-top-color:#c18c78!important}
+.page .culture-grid article:nth-child(4){background:#e7e5dc!important;border-top-color:#777b68!important}
+.page .culture-grid h2{margin:5px 0 11px!important;font:500 23px/1.25 var(--serif)!important;color:var(--ink)!important}
+.page .culture-grid p{margin:0!important;color:#55584f!important;font:400 13px/1.8 var(--sans)!important}
+@media(max-width:620px){.page .culture-grid{grid-template-columns:1fr!important;gap:14px!important}.page .culture-grid article{min-height:0!important;padding:21px 22px!important}}
