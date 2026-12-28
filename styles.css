@@ -380,3 +380,31 @@ main.page.contact-page > a.contact-email span{
   color:#efb49f!important;
   font:inherit!important;
 }
+
+
+/* Associació: capses clares per recuperar el contrast del text i evitar que
+   les lletres quedin damunt la franja verda del títol. */
+main.page.association-page{
+  background:linear-gradient(to bottom,var(--sage-dark) 0 355px,var(--paper) 355px)!important;
+}
+main.page.association-page > p:not(.eyebrow):not(.page-note){
+  position:relative!important;
+  z-index:1!important;
+  max-width:780px!important;
+  margin:0 auto 14px!important;
+  padding:17px 22px!important;
+  background:#e3e7df!important;
+  border:1px solid #d4dbd0!important;
+  border-left:3px solid #879482!important;
+  border-radius:2px!important;
+  box-shadow:0 5px 16px rgba(37,39,34,.06)!important;
+  color:#30382f!important;
+  font:400 15px/1.8 var(--sans)!important;
+}
+@media(max-width:620px){
+  main.page.association-page > p:not(.eyebrow):not(.page-note){
+    padding:14px 16px!important;
+    font-size:14px!important;
+    line-height:1.75!important;
+  }
+}
