@@ -408,3 +408,14 @@ main.page.association-page > p:not(.eyebrow):not(.page-note){
     line-height:1.75!important;
   }
 }
+
+
+/* Galeria d'imatges d'arxiu: retícula neta, sense numeració ni marcs pesants. */
+.images-page .image-collection{max-width:1080px;margin:34px auto 0}
+.images-page .image-collection h2{margin:0 0 15px;color:var(--ink);font:500 25px/1.25 var(--serif)}
+.archive-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.archive-image{display:block;overflow:hidden;background:#e5e1d7;aspect-ratio:4/3}
+.archive-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.archive-image:hover img{transform:scale(1.035)}
+@media(max-width:700px){.archive-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.images-page .image-collection h2{font-size:22px}}
+@media(max-width:420px){.archive-gallery{grid-template-columns:1fr}}
